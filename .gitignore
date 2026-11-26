@@ -1,0 +1,7 @@
+# .gitignore for NOIR store project
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+Thumbs.db
