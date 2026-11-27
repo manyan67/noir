@@ -26,11 +26,9 @@ jobs:
         with:
           node-version: 20
       - name: Install dependencies
-        working-directory: noir
         run: npm ci --legacy-peer-deps
 
       - name: Build
-        working-directory: noir
         run: npm run build
 
       - name: Upload artifact
